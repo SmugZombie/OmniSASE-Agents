@@ -1,5 +1,10 @@
 # OmniSASE Agents
 
+> **Moved.** OmniSASE is now **RustySASE**. New releases are published at
+> [RustyRmm/RustySASE-Agents](https://github.com/RustyRmm/RustySASE-Agents/releases). The update channel here offers
+> 0.3.0 as its last release; agents that install it check the new repository from then on. Nothing new will be
+> published here.
+
 Installable releases of the OmniSASE endpoint agents. This repository holds **binaries only**: no source code.
 Downloads are attached to each [release](../../releases).
 
